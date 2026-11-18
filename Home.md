@@ -41,12 +41,6 @@ Here you'll find guides, technical information, compatibility updates, and solut
 <img
   width="180"
   alt="ODD Planet Logo"
-  src="../raw/main/screenshots/odd-planet-mono-white.png#gh-dark-mode-only">
-
-<img
-  width="180"
-  alt="ODD Planet Logo"
-  src="../raw/main/screenshots/odd-planet-mono-black.png#gh-light-mode-only">
-*Building unusual things for an unusual planet.*
+  src="../raw/main/screenshots/odd-planet-primary-dark-transparent.png>
 
 </div>
