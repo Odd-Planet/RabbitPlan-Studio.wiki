@@ -38,8 +38,19 @@ Here you'll find guides, technical information, compatibility updates, and solut
 
 **Created and maintained by ODD Planet.**
 
-<img src="../raw/main/screenshots/odd-planet-logo.png" width="180" alt="ODD Planet Logo">
+---
+<div align="center">
 
+<strong>Created and maintained by ODD Planet.</strong>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../raw/main/screenshots/odd-planet-logo.png">
+  <img src="../raw/main/screenshots/odd-planet-mono-black.png" width="180" alt="ODD Planet Logo">
+</picture>
+
+<em>Building unusual things for an unusual planet.</em>
+
+</div>
 *Building unusual things for an unusual planet.*
 
 </div>
