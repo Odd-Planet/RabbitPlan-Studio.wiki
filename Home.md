@@ -38,19 +38,15 @@ Here you'll find guides, technical information, compatibility updates, and solut
 
 **Created and maintained by ODD Planet.**
 
----
-<div align="center">
+<img
+  width="180"
+  alt="ODD Planet Logo"
+  src="../raw/main/screenshots/odd-planet-mono-white.png#gh-dark-mode-only">
 
-<strong>Created and maintained by ODD Planet.</strong>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../raw/main/screenshots/odd-planet-logo.png">
-  <img src="../raw/main/screenshots/odd-planet-mono-black.png" width="180" alt="ODD Planet Logo">
-</picture>
-
-<em>Building unusual things for an unusual planet.</em>
-
-</div>
+<img
+  width="180"
+  alt="ODD Planet Logo"
+  src="../raw/main/screenshots/odd-planet-mono-black.png#gh-light-mode-only">
 *Building unusual things for an unusual planet.*
 
 </div>
