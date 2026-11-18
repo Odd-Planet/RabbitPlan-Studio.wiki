@@ -34,9 +34,12 @@ Here you'll find guides, technical information, compatibility updates, and solut
 - [[Latest Release](https://github.com/Odd-Planet/RabbitPlan-Studio/releases/latest)](https://github.com/Odd-Planet/RabbitPlan-Studio/releases/latest)
 
 ---
+<div align="center">
 
 **Created and maintained by ODD Planet.**
-<p align="center">
-  <img src="../raw/main/screenshots/odd-planet-logo.png" width="180" alt="ODD Planet Logo">
-</p>
+
+<img src="../raw/main/screenshots/odd-planet-logo.png" width="180" alt="ODD Planet Logo">
+
 *Building unusual things for an unusual planet.*
+
+</div>
