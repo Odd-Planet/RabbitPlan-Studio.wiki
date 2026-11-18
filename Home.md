@@ -38,9 +38,6 @@ Here you'll find guides, technical information, compatibility updates, and solut
 
 **Created and maintained by ODD Planet.**
 
-<img
-  width="180"
-  alt="ODD Planet Logo"
-  src="../raw/main/screenshots/odd-planet-primary-dark-transparent.png>
+<img src="../raw/main/screenshots/odd-planet-primary-dark-transparent.png" width="180" alt="ODD Planet Logo">
 
 </div>
