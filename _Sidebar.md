@@ -45,15 +45,15 @@
   <tbody>
     <tr>
       <td align="center"><kbd>01</kbd></td>
-      <td width="100%"><a href="Home">🏠 Home</a></td>
+      <td width="100%"><a href="Home🏠">🏠 Home</a></td>
     </tr>
     <tr>
       <td align="center"><kbd>02</kbd></td>
-      <td><a href="Installation-Guide">🚀 Installation Guide</a></td>
+      <td><a href="Installation-Guide🚀">🚀 Installation Guide</a></td>
     </tr>
     <tr>
       <td align="center"><kbd>03</kbd></td>
-      <td><a href="User-Guide">📖 User Guide</a></td>
+      <td><a href="User-Guide📖">📖 User Guide</a></td>
     </tr>
     <tr>
       <td align="center"><kbd>04</kbd></td>
