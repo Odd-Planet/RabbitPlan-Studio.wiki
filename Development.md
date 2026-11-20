@@ -252,6 +252,8 @@ Active priorities and planned improvements are tracked on the **[Roadmap](https:
 
 ---
 
+---
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Odd-Planet/RabbitPlan-Studio/main/rabbitplan-icon.png" width="72" alt="RabbitPlan Studio">
   <br>
@@ -259,7 +261,7 @@ Active priorities and planned improvements are tracked on the **[Roadmap](https:
   <br>
   <sub>Part of the ODD Planet universe</sub>
   <br><br>
-  <img src="https://raw.githubusercontent.com/Odd-Planet/RabbitPlan-Studio/main/oddplanet-logo.png" width="120" alt="ODD Planet">
+  <img src="https://github.com/user-attachments/assets/fc654829-4c32-4697-bb22-1fb871761709" width="120" alt="ODD Planet">
   <br>
   <sub>© 2026 ODD Planet · <a href="https://github.com/Odd-Planet/RabbitPlan-Studio">GitHub Repository</a></sub>
 </p>
