@@ -57,7 +57,7 @@
     </tr>
     <tr>
       <td align="center"><kbd>04</kbd></td>
-      <td><a href="Card-Templates">🧩 Card Templates</a></td>
+      <td><a href="🧩Card-Templates">🧩 Card Templates</a></td>
     </tr>
     <tr>
       <td align="center"><kbd>05</kbd></td>
